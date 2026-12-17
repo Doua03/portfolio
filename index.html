@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Doua Bouazza · Portfolio</title>
+<meta name="description" content="Portfolio of Doua Bouazza: VR/AR, AI and vision, IoT, and web projects." data-i18n-description>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500&family=Instrument+Sans:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="page">
+  <header class="nav">
+    <a class="nav-brand" href="#top" aria-label="Portfolio home" data-i18n-aria="Portfolio home">
+      <span class="nav-brand-mark" aria-hidden="true">✦</span>
+      <span class="nav-brand-copy"><strong>PORTFOLIO</strong></span>
+    </a>
+    <nav aria-label="Main navigation" data-i18n-aria="Main navigation">
+      <a href="#top" data-i18n="Home">Home</a><a href="#about" data-i18n="About">About</a><a href="#studies" data-i18n="Studies">Studies</a>
+      <a href="#work" data-i18n="Projects">Projects</a><a href="#achievements" data-i18n="Achievements">Achievements</a><a href="#contact" data-i18n="Contact">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <a class="nav-cta" href="#contact" aria-label="Let’s connect" data-i18n-aria="Let’s connect"><span data-i18n="Let’s connect" aria-hidden="true">Let’s connect</span><span class="nav-arrow" aria-hidden="true">↗</span></a>
+      <button class="language-toggle" id="language-toggle" type="button" aria-label="Switch to French">FR</button>
+    </div>
+  </header>
+
+  <section class="hero" id="top">
+    <div class="folder-back">
+      <figure class="polaroid">
+        <img src="assets/photo.jpg" alt="Portrait of Doua" data-i18n-alt="Portrait of Doua" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'ph',textContent:'Add assets/photo.jpg'}))">
+      </figure>
+      <div class="paper">
+        <span class="hero-kicker" data-i18n="ISAMM · DIGITAL IMAGING & VIRTUAL REALITY">ISAMM · DIGITAL IMAGING &amp; VIRTUAL REALITY</span>
+        <h1 class="hero-name" id="hero-name"></h1>
+        <p class="hero-intro" data-i18n="Building immersive worlds and useful digital experiences.">Building immersive worlds and useful digital experiences.</p>
+        <dl id="card"></dl>
+        <span class="stamp" id="stamp"></span>
+      </div>
+      <i class="star s1">✦</i><i class="star s2">✦</i><i class="star s3">✦</i>
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <h2 data-i18n="About me">About me</h2>
+    <div class="about-board">
+      <div class="bio-panel" id="bio"><span class="bio-tape" aria-hidden="true"></span></div>
+      <div class="skills-panel">
+        <span class="skills-label" data-i18n="My toolkit">My toolkit</span>
+        <div class="skills" id="skills"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="studies" id="studies">
+    <h2 data-i18n="My studies">My studies</h2>
+    <ol class="study-axis" id="study-list"></ol>
+  </section>
+
+  <section class="work" id="work">
+    <h2 data-i18n="Projects">Projects</h2>
+    <p class="sub" data-i18n="Open a folder to see what's inside.">Open a folder to see what's inside.</p>
+    <div class="cabinet" id="cabinet"></div>
+  </section>
+
+  <section class="achievements" id="achievements">
+    <h2 data-i18n="Challenges and achievements">Challenges and achievements</h2>
+    <div class="achievement-wall">
+      <article class="achievement award-card">
+        <span class="pin" aria-hidden="true"></span>
+        <span class="award-seal"><span data-i18n="1st">1st</span><span data-i18n="place">place</span></span>
+        <span class="achievement-number" data-i18n="01 / Challenge">01 / Challenge</span>
+        <div>
+          <span class="achievement-tag" data-i18n="1st place · Hackathon">1st place · Hackathon</span>
+          <h3>Épermi</h3>
+          <blockquote data-i18n="Safer roads, designed in 48 hours.">Safer roads, designed in 48 hours.</blockquote>
+          <p data-i18n="A smart mobile app built around geolocation and national accident data, warning drivers near high-risk zones and encouraging safer driving.">A smart mobile app built around geolocation and national accident data, warning drivers near high-risk zones and encouraging safer driving.</p>
+          <small><span data-i18n="Built in">Built in</span> <span data-i18n="1–2 days">1–2 days</span></small>
+          <a class="certificate-link btn" href="assets/certificates/epermi-certificate.pdf" target="_blank" rel="noopener" data-i18n="View Épermi certificate (PDF)">View Épermi certificate (PDF)</a>
+        </div>
+      </article>
+      <article class="achievement paper-card">
+        <span class="pin" aria-hidden="true"></span>
+        <span class="achievement-number" data-i18n="02 / Research">02 / Research</span>
+        <div>
+          <span class="achievement-tag" data-i18n="Paper accepted and presented">Paper accepted and presented</span>
+          <h3>IAMM 2026</h3>
+          <p class="paper-kicker" data-i18n="Research paper & conference presentation">Research paper & conference presentation</p>
+          <p data-i18n="Presented EcoDesign research:">Presented EcoDesign research:</p>
+          <p class="paper-title"><em data-i18n="“A Data-Driven Eco-Design Support Platform Based on Idemat Data and Nearest-Neighbor Recommendation”">“A Data-Driven Eco-Design Support Platform Based on Idemat Data and Nearest-Neighbor Recommendation”</em></p>
+          <small><span data-i18n="Conference">Conference</span> <span data-i18n="December 10–12, 2026">December 10–12, 2026</span></small>
+          <a class="certificate-link btn" href="assets/certificates/iamm-2026-certificate.pdf" target="_blank" rel="noopener" data-i18n="View participant certificate (PDF)">View participant certificate (PDF)</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <h2 data-i18n="Let's make something.">Let's make something.</h2>
+    <p id="open-to"></p>
+    <div class="row" id="links"></div>
+  </section>
+</main>
+
+<div class="overlay" id="overlay" role="dialog" aria-modal="true" aria-labelledby="ov-title" hidden>
+  <div class="sheet">
+    <div class="sheet-top"><button class="btn" id="close" data-i18n="Back to folders">Back to folders</button><span id="ov-count"></span></div>
+    <h2 id="ov-title"></h2>
+    <p class="sub" id="ov-intro"></p>
+    <div class="view" id="view"></div>
+  </div>
+</div>
+
+<aside class="drawer" id="drawer" hidden></aside>
+
+<script src="profile.js"></script>
+<script src="projects.js"></script>
+<script src="translations.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
