@@ -30,7 +30,7 @@ const TRANSLATIONS = {
     "About me": "À propos de moi",
     "My toolkit": "Mes outils",
     "My studies": "Mes études",
-    "Open a folder to see what's inside.": "Ouvrez un dossier pour découvrir les projets.",
+    "My work moves from immersive worlds and 3D, through AI and connected devices, to the apps and visuals that bring ideas together.": "Mon travail va des univers immersifs et de la 3D à l’IA et aux objets connectés, puis aux applications et aux visuels qui relient les idées.",
     "Open folder": "Ouvrir le dossier",
     "Challenges and achievements": "Défis et réalisations",
     "1st": "1re",

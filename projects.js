@@ -43,10 +43,10 @@ const AIESEC_SINGLES = [1, 6, 7, 8, 9, 10, 11, 18, 33].map(aiesecPoster);
 
 const DOMAINS = [
   { id: "xr",  layout: "reel",    name: "VR, AR and 3D",              color: "#f0b6c6", intro: "Immersive scenes built in Unity, where you move, touch and react." },
+  { id: "games", layout: "reel",  name: "Games and creative 3D",      color: "#c2b6dc", intro: "Game worlds, cinematic environments and interactive survival experiences." },
   { id: "ai",  layout: "lab",     name: "AI and vision",              color: "#c9d4a8", intro: "Models and tools that learn from data or read what a camera sees." },
   { id: "iot", layout: "system",  name: "IoT and embedded",           color: "#f6b48d", intro: "Sensors, microcontrollers and the dashboards that make sense of them." },
   { id: "web", layout: "browser", name: "Web, mobile and automation", color: "#e9dfc6", intro: "Platforms and apps that solve a concrete problem for a company or a driver." },
-  { id: "games", layout: "reel",  name: "Games and creative 3D",      color: "#c2b6dc", intro: "Game worlds, cinematic environments and interactive survival experiences." },
   { id: "design", layout: "browser", name: "Digital design and posters", color: "#f2d38b", intro: "Digital campaign materials and visual communication created during AIESEC experience." }
 ];
 
