@@ -10,7 +10,11 @@ const TRANSLATIONS = {
     "Binôme · Social impact": "Pair project · Social impact",
     "Binôme · Internship, AMAVI": "Pair project · Internship, AMAVI",
     "Binôme · Internship, Treetronix": "Pair project · Internship, Treetronix",
-    "Binôme · Article submitted": "Pair project · Article submitted"
+    "Binôme · Article submitted": "Pair project · Article submitted",
+    "Project concept developed in 24 hours.": "Project concept developed in 24 hours.",
+    "An app concept that would use geolocation and national accident data to warn drivers about high-risk zones and encourage safer driving. Implementation is not yet complete.": "An app concept that would use geolocation and national accident data to warn drivers about high-risk zones and encourage safer driving. Implementation is not yet complete.",
+    "Project phase": "Project phase",
+    "Concept development · 24 hours": "Concept development · 24 hours"
   },
   fr: {
     "Portfolio home": "Accueil du portfolio",
@@ -37,10 +41,10 @@ const TRANSLATIONS = {
     "place": "place",
     "01 / Challenge": "01 / Défi",
     "1st place · Hackathon": "1re place · Hackathon",
-    "Safer roads, designed in 48 hours.": "Des routes plus sûres, imaginées en 48 heures.",
-    "A smart mobile app built around geolocation and national accident data, warning drivers near high-risk zones and encouraging safer driving.": "Une application mobile qui s'appuie sur la géolocalisation et les données nationales d'accidents pour alerter les conducteurs des zones à risque et encourager une conduite plus sûre.",
-    "Built in": "Réalisé en",
-    "1–2 days": "1 à 2 jours",
+    "Project concept developed in 24 hours.": "Concept du projet élaboré en 24 heures.",
+    "An app concept that would use geolocation and national accident data to warn drivers about high-risk zones and encourage safer driving. Implementation is not yet complete.": "Un concept d’application qui utiliserait la géolocalisation et les données nationales d’accidents pour alerter les conducteurs des zones à risque et encourager une conduite plus sûre. L’implémentation n’est pas encore terminée.",
+    "Project phase": "Phase du projet :",
+    "Concept development · 24 hours": "Élaboration du concept · 24 heures",
     "View Épermi certificate (PDF)": "Voir le certificat Épermi (PDF)",
     "02 / Research": "02 / Recherche",
     "Paper accepted and presented": "Article accepté et présenté",
