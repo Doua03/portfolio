@@ -94,7 +94,8 @@ const PROJECTS = [
     meta: { "Language": "MATLAB", "Duration": "Course project" },
     built: ["Transform module", "Filters module", "Spectrum module", "Extract module", "A guide for choosing between spectrum, transformation and filters"],
     pipeline: ["Image", "Transform, filters, spectrum or extract", "Processed image"],
-    tech: ["MATLAB", "Image processing"] },
+    tech: ["MATLAB", "Image processing"],
+    links: { "Code": "https://github.com/Doua03/ImageLab" } },
 
   /* ---------- IoT and embedded ---------- */
   { domain: "iot", title: "EcoBot", tag: "Binôme · Internship, AMAVI",
